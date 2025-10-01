@@ -126,3 +126,31 @@ h1, h2, h3, p {
     margin-top: 5.5rem; 
     padding-left: 22rem;
 }
+
+@media screen and (max-width: 600px) {
+ body {
+    display: grid;
+    background-color: rgb(225, 225, 124);
+    color: rgb(171, 216, 165);
+    }
+}
+    
+@media screen and (min-width: 600px) and (max-width: 992px) {
+    body {
+        display: grid;
+        height: auto;
+        flex-direction: column;
+        gap: 2rem;
+
+         background-color: rgb(198, 243, 242);  */
+        color: rgb(181, 128, 128);
+
+    }
+}
+@media screen and (min-width: 993px){
+    body {
+        display: grid;
+        /* background-color:rgb(74, 74, 181) ; */
+        color: rgb(124, 109, 109);
+    }
+}
